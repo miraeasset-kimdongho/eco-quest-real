@@ -1,0 +1,14 @@
+.DS_Store
+node_modules
+dist
+build
+.next
+.turbo
+.parcel-cache
+.corepack
+coverage
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
